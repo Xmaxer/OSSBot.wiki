@@ -4,4 +4,5 @@
 - Smart system of the most commonly price checked items
 - Price history of each item, get last known price if it's unknown.
 https://rsbuddy.com/exchange/summary.json
+
 https://rsbuddy.com/exchange/names.json
