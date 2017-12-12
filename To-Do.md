@@ -1,0 +1,2 @@
+- Add ability to follow validated players
+- Change system to SQL tables for player tracking
